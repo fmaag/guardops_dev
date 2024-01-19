@@ -1025,3 +1025,26 @@ export const DeleteBlackIcon = ({ className }) => {
 
   );
 };
+
+export const ChartIcon = ({ className }) => {
+  return (
+<svg className={className} width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="1" y="1" width="18" height="18" rx="5" stroke="#2B3F6C" stroke-width="1.5"/>
+<path d="M6.3999 14.5L6.3999 11.8" stroke="#2B3F6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 14.5L10 5.5" stroke="#2B3F6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.6001 14.5L13.6001 8.2" stroke="#2B3F6C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+    );
+  };
+
+  export const BookIcon = ({ className }) => {
+    return (
+      <svg className={className}  width="23" height="20" viewBox="0 0 23 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M11.5 2.11745V18.9906M11.5 2.11745L12.6001 1.70461C15.1036 0.765132 17.8964 0.765131 20.3999 1.70461C21.0643 1.95395 21.5 2.55769 21.5 3.22907V17.0797C21.5 18.0016 20.5075 18.632 19.5951 18.2896C17.6082 17.544 15.3918 17.544 13.4049 18.2896L11.5137 18.9993C11.5071 19.0018 11.5 18.9972 11.5 18.9906M11.5 2.11745L10.3999 1.70461C7.89638 0.765132 5.10362 0.765131 2.60014 1.70461C1.93569 1.95395 1.5 2.55769 1.5 3.22907V17.0797C1.5 18.0016 2.49247 18.632 3.40485 18.2896C5.39175 17.544 7.60825 17.544 9.59515 18.2896L11.4863 18.9993C11.4929 19.0018 11.5 18.9972 11.5 18.9906" stroke="#676767" stroke-width="1.5"/>
+      </svg>
+      
+      );
+    };
+  
+
