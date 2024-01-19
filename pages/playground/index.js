@@ -558,18 +558,18 @@ const index = () => {
                 Versions
               </h1>
               <ul className="list-disc px-[8px]">
-                {runsHistory.map((innerArray) =>
-                  innerArray.map((run, innerIndex) => (
+                {runsHistory.map((run) =>
+                 (
                     <li
-                      key={innerIndex}
+                      key={run.id}
                       className="run-link text-[#656565] text-[12px] font-Inter font-medium mt-[10px]"
-                      onClick={() => handleRunClick(run.attributes.prompt)}
+                      onClick={() => handleRunClick(run.prompt)}
                     >
-                      {run.attributes.prompt.length > 20
-                        ? run.attributes.prompt.substring(0, 16) + "..."
-                        : run.attributes.prompt}{" "}
+                      {0 > 20
+                        ? run.prompt.substring(0, 16) + "..."
+                        : run.prompt}{" "}
                     </li>
-                  ))
+                  )
                 )}
               </ul>
             </div>
