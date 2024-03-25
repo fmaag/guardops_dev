@@ -1,3 +1,4 @@
+
 export default function ModelSettings({ settings, onSettingsChange }) {
   const calculateSliderBackground = (name, value) => {
     const percentage = (name / value) * 100;

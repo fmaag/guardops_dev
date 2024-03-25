@@ -1,26 +1,23 @@
-import React, { useState, useEffect, useRef, useCallback } from "react";
+'use client'
+
+import {React, useState, useEffect, useRef, useCallback}  from "react";
 import Sidebar from "@/components/Sidebar/Sidebar";
-import {
-  DeleteBlackIcon,
-  EditBlackIcon,
-  LockIcon,
-  RightIcon,
-} from "@/public/Assets/Icons/Allsvg";
-import { Fragment } from "react";
-import { Listbox, Transition } from "@headlessui/react";
-import { MdKeyboardArrowUp } from "react-icons/md";
-import { FiPlus } from "react-icons/fi";
+import   {DeleteBlackIcon,  EditBlackIcon,  LockIcon,  RightIcon}from "@/public/Assets/Icons/Allsvg";
+import  Fragment  from "react";
+import  {Listbox, Transition}  from "@headlessui/react";
+import  MdKeyboardArrowUp  from "react-icons/md";
+import  FiPlus from "react-icons/fi";
 import Version from "@/components/Playground/Version";
 import PromptTemplates from "@/components/modal/PromptTemplates";
-import { Switch } from "@headlessui/react";
+import  Switch  from "@headlessui/react";
 import debounce from "lodash/debounce";
 import styles from "@/styles/TextHighlighter.module.css";
-import { useSearchParams } from "next/navigation";
+import  {useSearchParams}  from "next/navigation";
 import NewPrompt from "@/components/modal/NewPrompt";
 import DeleteModal from "@/components/modal/DeleteModal";
 import Logout from "@/components/Logout/Logout";
 import Chat_version from "@/components/Playground/chat_version";
-import { getUserRole } from "@/helper/getRole";
+import  {getUserRole}  from "@/helper/getRole";
 import Loader from "@/components/Loader/Loader";
 
 function classNames(...classes) {
